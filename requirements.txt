@@ -1,0 +1,6 @@
+pandas
+matplotlib
+seaborn
+streamlit>=1.25.0
+babel
+altair<5
